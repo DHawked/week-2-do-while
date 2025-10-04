@@ -1,0 +1,14 @@
+C:\Users\sahin\OneDrive\Desktop\Do-While\bin\Debug\net6.0\DoWhilePratik.exe
+C:\Users\sahin\OneDrive\Desktop\Do-While\bin\Debug\net6.0\DoWhilePratik.deps.json
+C:\Users\sahin\OneDrive\Desktop\Do-While\bin\Debug\net6.0\DoWhilePratik.runtimeconfig.json
+C:\Users\sahin\OneDrive\Desktop\Do-While\bin\Debug\net6.0\DoWhilePratik.dll
+C:\Users\sahin\OneDrive\Desktop\Do-While\bin\Debug\net6.0\DoWhilePratik.pdb
+C:\Users\sahin\OneDrive\Desktop\Do-While\obj\Debug\net6.0\DoWhilePratik.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\sahin\OneDrive\Desktop\Do-While\obj\Debug\net6.0\DoWhilePratik.AssemblyInfoInputs.cache
+C:\Users\sahin\OneDrive\Desktop\Do-While\obj\Debug\net6.0\DoWhilePratik.AssemblyInfo.cs
+C:\Users\sahin\OneDrive\Desktop\Do-While\obj\Debug\net6.0\DoWhilePratik.csproj.CoreCompileInputs.cache
+C:\Users\sahin\OneDrive\Desktop\Do-While\obj\Debug\net6.0\DoWhilePratik.dll
+C:\Users\sahin\OneDrive\Desktop\Do-While\obj\Debug\net6.0\refint\DoWhilePratik.dll
+C:\Users\sahin\OneDrive\Desktop\Do-While\obj\Debug\net6.0\DoWhilePratik.pdb
+C:\Users\sahin\OneDrive\Desktop\Do-While\obj\Debug\net6.0\DoWhilePratik.genruntimeconfig.cache
+C:\Users\sahin\OneDrive\Desktop\Do-While\obj\Debug\net6.0\ref\DoWhilePratik.dll
